@@ -10,7 +10,7 @@ You can contribute, too! Lend your talents to build something meaningful and use
 - [Email List](https://groups.google.com/forum/#!forum/openlexington) - use this for announcements and routine group conversation.
 - [Meetup / Events list](http://meetup.com/OpenLexington) - this is where we'll announce all our meetups and events.
 - [Twitter](https://twitter.com/openlexington/) - we'll announce things here, and @-mention us to share notable civic technology projects publicly
-- [Gittr](https://gitter.im/openlexington) - use this for quick internal chat, and things like linksharing during events
+- [Gitter](https://gitter.im/openlexington) - use this for quick internal chat, and things like linksharing during events
 
 ## Roles
 
