@@ -1,0 +1,40 @@
+Our Brigade's main contacts in the Lexington-Fayette Urban County Government are the Executive Branch (Mayor's Office) and Legislative Branch (Urban County Council).
+
+## Mayor's Office
+
+- Jim Gray, Mayor
+- Derek Paulsen, Commissioner of Planning
+- Shaye Rabold, Policy Advisor
+- Jammie Emmons, Chief of Staff
+- Scott Shapiro, Advisor
+- Aldona Valicenti, Chief Information Officer
+- [Chad Cottle](http://www.linkedin.com/pub/chad-cottle-c-ciso-ceh-casp/10/a2b/966), Chief Security Officer and Deputy Chief Information Officer
+
+## Council Members
+
+Lexington's Urban County Council (with a merged city/county government, this is the name for our City Council) consists of three At-Large members (one of which serves as Vice Mayor) and 12 Council District members.
+
+### At-Large
+
+- Steve Kay
+- Kevin O. Stinnett
+- Richard Maloney
+
+### Districts
+
+1. Chris Ford
+2. Shevawn Akers
+3. Jake Gibbs
+4. Susan Lamb
+5. Bill Farmer, Jr.
+6. Angela Evans
+7. Jennifer Scutchfield
+8. Fred V. Brown
+9. Jennifer Mossotti 
+10. Amanda Mays Bledsoe
+11. Peggy Henson
+12. Ed Lane
+
+## 2013 - 2014
+
+See [list](http://www.lexingtonky.gov/index.aspx?page=325)
