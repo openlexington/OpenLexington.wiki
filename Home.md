@@ -31,3 +31,33 @@ So, you want to hack with us? Here are a few things you can do to get started:
 4. Select a project or [issue](https://github.com/openlexington/openlexington/issues) that interests you
 5. Talk with any current project members or the Delivery Lead
 6. Build stuff, have fun!
+
+## How you can help
+
+There are lots of ways you can help with the Brigade, and writing code is but one of many skills that we need. Here are a few ideas to get you started.
+
+### If you like talking with people
+
+- Meet with [Urban County Councilmembers](http://www.lexingtonky.gov/index.aspx?page=325) to discover needs throughout Lexington
+- Connect with community organizations like Lexington Health Department, LexTran, and Fayette County Public Schools to identify challenges where the Brigade can help
+
+### If you like talking with computers
+
+- Re-deploy a [civic app](http://www.codeforamerica.org/apps/) from another city
+- Build [new civic apps](https://github.com/openlexington/openlexington/issues) with friends from our Brigade
+- Maintain and improve our [existing civic apps](https://github.com/openlexington/)
+
+### If you like to write
+
+- Promote usage of our existing tools like the [Open Data Portal](http://data.lexingtonky.gov), [What's My District](http://whatsmydistrict.org/), and [Look At Lex](http://lookatlex.org/#/)
+- Blog and Tweet about successes of our Brigade and challenges in our community that we'd like to help solve
+
+### If you like designing things for humans to use
+
+- Improve the UX and visual design of our [civic apps](https://github.com/openlexington/)
+- Create promotional materials to grow group membership, encourage usage of our civic apps, and to welcome community members to our [events](http://meetup.com/openlexington)
+
+### If you like to make maps
+
+- Contribute to community geospatial data, using [OpenStreetMap](http://www.openstreetmap.org/#map=12/38.0400/-84.5000) and [Lexington Wiki](http://lexington-wiki.org/)
+- Create visualizations using your GIS skills and our [Open Data Portal](http://data.lexingtonky.gov)
