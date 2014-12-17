@@ -1,4 +1,4 @@
-Our Brigade's main contacts in the Lexington-Fayette Urban County Government are the Executive Branch (Mayor's Office) and Legislative Branch (Urban County Council).
+Our Brigade's main contacts in the Lexington-Fayette Urban County Government (LFUCG) are the Executive Branch (Mayor's Office) and Legislative Branch (Urban County Council).
 
 ## Mayor's Office
 
@@ -12,7 +12,7 @@ Our Brigade's main contacts in the Lexington-Fayette Urban County Government are
 
 ## Council Members
 
-Lexington's Urban County Council (with a merged city/county government, this is the name for our City Council) consists of three At-Large members (one of which serves as Vice Mayor) and 12 Council District members.
+Lexington's [Urban County Council](http://www.lexingtonky.gov/index.aspx?page=325) (with a merged city/county government, this is the name for our City Council) consists of three At-Large members (one of which serves as Vice Mayor) and 12 Council District members.
 
 ### At-Large
 
@@ -35,6 +35,6 @@ Lexington's Urban County Council (with a merged city/county government, this is 
 11. Peggy Henson
 12. Ed Lane
 
-## 2013 - 2014
+## Other Public Sector contacts
 
-See [list](http://www.lexingtonky.gov/index.aspx?page=325)
+In Lexington, organizations like the [transit authority](http://lextran.com/), [health department](http://www.lexingtonhealthdepartment.org/), and [school district](http://www.fcps.net/) operate independently from LFUCG.
