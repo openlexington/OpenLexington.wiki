@@ -28,7 +28,7 @@ So, you want to hack with us? Here are a few things you can do to get started:
 1. Join our [Email list](https://groups.google.com/forum/#!forum/openlexington)
 2. Come to a [Meetup](http://meetup.com/OpenLexington)
 3. Join our [GitHub Organization](https://github.com/openlexington)
-4. Select a project or [issue](https://github.com/openlexington/openlexington/issues) that interests you
+4. Select a [project](https://docs.google.com/document/d/1wo_skwazuom_Zkp7AmCSjy5JD8Z5WYSbhr2IUmqWdQ0/edit) or [issue](https://github.com/openlexington/openlexington/issues) that interests you
 5. Talk with any current project members or the Delivery Lead
 6. Build stuff, have fun!
 
