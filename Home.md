@@ -4,12 +4,13 @@ OpenLexington volunteers are citizen engineers, professional software developers
 
 You can contribute, too! Lend your talents to build something meaningful and useful.
 
-## The Basics
+## Communicating
 
-- [Website](http://openlexington.org/)
-- [Email List](https://groups.google.com/forum/#!forum/openlexington)
-- [Meetup / Events list](http://meetup.com/OpenLexington)
-- [Twitter](https://twitter.com/openlexington/)
+- [Website](http://openlexington.org/) - basic info about our group is here
+- [Email List](https://groups.google.com/forum/#!forum/openlexington) - use this for announcements and routine group conversation.
+- [Meetup / Events list](http://meetup.com/OpenLexington) - this is where we'll announce all our meetups and events.
+- [Twitter](https://twitter.com/openlexington/) - we'll announce things here, and @-mention us to share notable civic technology projects publicly
+- [Gittr](https://gitter.im/openlexington) - use this for quick internal chat, and things like linksharing during events
 
 ## Roles
 
@@ -24,9 +25,9 @@ You can find more on the Roles [here](https://docs.google.com/document/d/1oEB1Cu
 
 So, you want to hack with us? Here are a few things you can do to get started:
 
-1. Join our Email list
-2. Come to a Meetup
-3. Join our GitHub Organization
-4. Select a project or issue that interests you
+1. Join our [Email list](https://groups.google.com/forum/#!forum/openlexington)
+2. Come to a [Meetup](http://meetup.com/OpenLexington)
+3. Join our [GitHub Organization](https://github.com/openlexington)
+4. Select a project or [issue](https://github.com/openlexington/openlexington/issues) that interests you
 5. Talk with any current project members or the Delivery Lead
 6. Build stuff, have fun!
