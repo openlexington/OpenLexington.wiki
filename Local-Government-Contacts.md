@@ -38,3 +38,8 @@ Lexington's [Urban County Council](http://www.lexingtonky.gov/index.aspx?page=32
 ## Other Public Sector contacts
 
 In Lexington, organizations like the [transit authority](http://lextran.com/), [health department](http://www.lexingtonhealthdepartment.org/), and [school district](http://www.fcps.net/) operate independently from LFUCG.
+
+- [Fayette County PVA](http://www.fayette-pva.com/) - David O'Neill
+- [Lexington Health Department](http://www.lexingtonhealthdepartment.org/) - Kevin Hall, Greg Hiles
+- [Fayette County Public Schools](http://www.fcps.net/)
+- [LexTran](http://lextran.com/) - Jill Barnett
