@@ -43,3 +43,4 @@ In Lexington, organizations like the [transit authority](http://lextran.com/), [
 - [Lexington Health Department](http://www.lexingtonhealthdepartment.org/) - Kevin Hall, Greg Hiles
 - [Fayette County Public Schools](http://www.fcps.net/)
 - [LexTran](http://lextran.com/) - Jill Barnett
+- [Lexington Public Library](http://lexpublib.org) - Lindsay Mattingly (ESL classes)
